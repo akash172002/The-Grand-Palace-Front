@@ -3,7 +3,7 @@
     "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
     "skipLibCheck": true,
-    "strict": true,
+    "strict": false,
     "noEmit": true,
     "esModuleInterop": true,
     "module": "esnext",
@@ -19,8 +19,41 @@
     ],
     "paths": {
       "@/*": ["./*"]
-    }
+    },
+    "strict": false
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "include": [
+    "app/_components/DeleteReservation.jsx",
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    "app/_components/CabinList.jsx",
+    "app/_components/CabinCard.jsx",
+    "app/_components/Header.jsx",
+    "app/page.jsx",
+    "app/not-found.jsx",
+    "app/loading.jsx",
+    "app/layout.jsx",
+    "app/error.jsx",
+    "app/cabins/page.jsx",
+    "app/cabins/loading.jsx",
+    "app/cabins/[cabinId]/page.jsx",
+    "app/cabins/[cabinId]/not-found.jsx",
+    "app/account/page.jsx",
+    "app/account/layout.jsx",
+    "app/account/reservations/page.jsx",
+    "app/account/profile/page.jsx",
+    "app/about/page.jsx",
+    "app/_components/SpinnerMini.jsx",
+    "app/_components/Spinner.jsx",
+    "app/_components/SignOutButton.jsx",
+    "app/_components/SignInButton.jsx",
+    "app/_components/SideNavigation.jsx",
+    "app/_components/SelectCountry.jsx",
+    "app/_components/ReservationCard.jsx",
+    "app/_components/Navigation.jsx",
+    "app/_components/Logo.jsx"
+  ],
   "exclude": ["node_modules"]
 }
